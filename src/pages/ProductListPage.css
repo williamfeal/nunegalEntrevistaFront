@@ -1,0 +1,17 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.page__status {
+  margin: 0;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.page__status--error {
+  background: #fee2e2;
+  color: #b91c1c;
+}
